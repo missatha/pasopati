@@ -4,6 +4,8 @@
 
 Purwarupa Kartika Cyber Hackathon 2026, kategori Penangkalan. Perintah operasi dan logistik militer yang **tak bisa ditiru** dan **tahan komputer kuantum**.
 
+<sub>Top 10 out of 340 teams at Kartika Cyber Hackathon 2026. Not a podium finish, but a valuable lesson.</sub>
+
 🔗 **Coba langsung:** https://missatha.github.io/pasopati/
 🎬 **Video demo:** [YouTube](LINK_YOUTUBE) — *PASOPATI 🏹 – Tim Cyberbaddies | Demo Post-Quantum Cryptography untuk Kartika Cyber Hackathon 2026*
 
